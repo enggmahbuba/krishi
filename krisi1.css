@@ -1,0 +1,843 @@
+/* ============================================= */
+/* GLOBAL STYLES & VARIABLES                     */
+/* ============================================= */
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;700;900&display=swap');
+
+:root {
+    --primary-green: #2a9d8f;
+    --dark-green: #264653;
+    --font-family: 'Outfit', sans-serif;
+    --text-color: #333;
+    --light-grey: #f8f9fa;
+    --border-color: #eee;
+}
+
+body {
+    font-family: var(--font-family);
+    color: var(--text-color);
+    scroll-behavior: smooth;
+    overflow-x: hidden; /* Prevent horizontal scroll due to animations */
+}
+
+.section-title {
+    color: var(--dark-green);
+    font-weight: 700;
+    margin-bottom: 1.5rem;
+    position: relative;
+    padding-bottom: 10px;
+}
+.mission{
+   position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 40px;
+    height: 2px;
+    background-color: var(--primary-green);
+    border-radius: 2px;
+     transition: width 1s ease;
+}
+.section-title:hover .mission,
+.section-title:active .mission { /* active = works on touch */
+    width: 200px;
+}
+
+
+/*.section-title::after {
+    content: '';
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 70px;
+    height: 4px;
+    background-color: var(--primary-green);
+    border-radius: 2px;
+}
+*/
+/* Center title */
+.vission{
+   position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 40px;
+    height: 2px;
+    background-color: var(--primary-green);
+    border-radius: 2px;
+     transition: width 1s ease;
+}
+.section-title:hover .vission,
+.section-title:active .vission { /* active = works on touch */
+    width: 200px;
+}
+
+.featured {
+  position: absolute;
+  bottom: 0;
+  left: 50%;                /* position in the middle */
+  transform: translateX(-50%); /* shift back by half width */
+  width: 40px;
+  height: 2px;
+  background-color: var(--primary-green);
+  border-radius: 2px;
+  transition: width 1s ease;
+}
+
+.section-title.mb-5:hover .featured,
+.section-title.mb-5 .vission {
+  width: 300px;  /* expands equally from center */
+}
+.impact{
+  position: absolute;
+  bottom: 0;
+  left: 50%;                /* position in the middle */
+  transform: translateX(-50%); /* shift back by half width */
+  width: 40px;
+  height: 2px;
+  background-color: var(--primary-green);
+  border-radius: 2px;
+  transition: width 1s ease;
+}
+.section-title.text-white:hover .impact,
+.section-title.text-white.impact {
+  width: 300px;  /* expands equally from center */
+}
+.presence{
+   position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 40px;
+    height: 2px;
+    background-color: var(--primary-green);
+    border-radius: 2px;
+     transition: width 1s ease;
+}
+
+.section-title:hover .presence,
+.section-title:active .presence { /* active = works on touch */
+    width: 300px;
+}
+.explore{
+  position: absolute;
+  bottom: 0;
+  left: 50%;                /* position in the middle */
+  transform: translateX(-50%); /* shift back by half width */
+  width: 40px;
+  height: 2px;
+  background-color: var(--primary-green);
+  border-radius: 2px;
+  transition: width 1s ease;
+}
+.section-title.mb-5:hover .explore,
+.section-title .mb-5.explore {
+  width: 300px;  /* expands equally from center */
+}
+
+
+
+.card-title {
+  position: relative; /* make the title the parent for absolute positioning */
+  display: inline-block; /* shrink-wrap around text */
+}
+
+.Pesticide {
+  position: absolute;
+
+  bottom: 0;            /* line stays at bottom of text */
+  left: 50%;            /* center horizontally */
+  transform: translateX(-50%) scaleX(0); /* initially hidden (scaleX=0) */
+  width: 100%;          /* full width for expansion */
+  height: 2px;
+  background-color: var(--primary-green);
+  border-radius: 2px;
+  transform-origin: center; /* expand from center */
+  transition: transform 0.5s ease;
+}
+
+.card-title:hover .Pesticide {
+  transform: translateX(-50%) scaleX(1); /* expand fully on hover */
+}
+.growth {
+  position: absolute;
+
+  bottom: 0;            /* line stays at bottom of text */
+  left: 50%;            /* center horizontally */
+  transform: translateX(-50%) scaleX(0); /* initially hidden (scaleX=0) */
+  width: 100%;          /* full width for expansion */
+  height: 2px;
+  background-color: var(--primary-green);
+  border-radius: 2px;
+  transform-origin: center; /* expand from center */
+  transition: transform 0.5s ease;
+}
+
+.card-title:hover .growth {
+  transform: translateX(-50%) scaleX(1); /* expand fully on hover */
+}
+.tractor {
+  position: absolute;
+
+  bottom: 0;            /* line stays at bottom of text */
+  left: 50%;            /* center horizontally */
+  transform: translateX(-50%) scaleX(0); /* initially hidden (scaleX=0) */
+  width: 100%;          /* full width for expansion */
+  height: 2px;
+  background-color: var(--primary-green);
+  border-radius: 2px;
+  transform-origin: center; /* expand from center */
+  transition: transform 0.5s ease;
+}
+
+.card-title:hover .tractor {
+  transform: translateX(-50%) scaleX(1); /* expand fully on hover */
+}
+.greenhouse {
+  position: absolute;
+
+  bottom: 0;            /* line stays at bottom of text */
+  left: 50%;            /* center horizontally */
+  transform: translateX(-50%) scaleX(0); /* initially hidden (scaleX=0) */
+  width: 100%;          /* full width for expansion */
+  height: 2px;
+  background-color: var(--primary-green);
+  border-radius: 2px;
+  transform-origin: center; /* expand from center */
+  transition: transform 0.5s ease;
+}
+
+.card-title:hover .greenhouse {
+  transform: translateX(-50%) scaleX(1); /* expand fully on hover */
+}
+.text-success {
+    position: relative;
+    display: inline-block;
+}
+
+
+
+.text-center .section-title::after {
+    left: 50%;
+    transform: translateX(-50%);
+}
+
+.btn-success {
+    background-color: var(--primary-green) !important;
+    border-color: var(--primary-green) !important;
+    transition: background-color 0.3s ease, transform 0.3s ease;
+}
+
+.btn-success:hover {
+    background-color: var(--dark-green) !important;
+    transform: translateY(-2px);
+}
+
+.btn-outline-success {
+    color: var(--primary-green) !important;
+    border-color: var(--primary-green) !important;
+    transition: all 0.3s ease;
+}
+.btn-outline-success:hover {
+    background-color: var(--primary-green) !important;
+    color: white !important;
+    transform: translateY(-2px);
+}
+
+/* Flaticon general styling */
+i.fi {
+    margin-right: 5px;
+}
+
+/* ============================================= */
+/* NAVIGATION BARS                               */
+/* ============================================= */
+.top-nav {
+    font-size: 0.85rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 5%;
+    height: 40px;
+    border-bottom: 1px solid var(--border-color);
+    background-color: #fff;
+    color: #666;
+}
+
+.top-nav a {
+    color: #666;
+    text-decoration: none;
+    margin: 0 10px;
+    transition: color 0.3s ease;
+    display: inline-flex;
+    align-items: center;
+}
+
+.top-nav a:hover {
+    color: var(--primary-green);
+}
+
+.top-nav .separator {
+    color: #ccc;
+    user-select: none;
+    margin: 0 5px;
+}
+
+.main-nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 5%;
+    height: 80px;
+    background-color: white;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+}
+
+.main-nav .logo img {
+    height: 45px;
+    width: auto;
+}
+
+.search-bar {
+    position: relative;
+    flex: 1;
+    max-width: 600px; /* Increased max-width */
+    margin: 0 2rem;
+}
+
+.search-bar input {
+    width: 100%;
+    padding: 10px 20px 10px 45px;
+    border: 1px solid #ddd;
+    border-radius: 50px;
+    transition: all 0.3s ease;
+    font-size: 0.95rem;
+}
+
+.search-bar input:focus {
+    outline: none;
+    border-color: var(--primary-green);
+    box-shadow: 0 0 0 3px rgba(42, 157, 143, 0.2);
+}
+
+.search-bar button {
+    position: absolute;
+    right: 0;
+    top: 0;
+    height: 100%;
+    width: 60px;
+    background-color: var(--primary-green);
+    border: none;
+    border-top-right-radius: 50px;
+    border-bottom-right-radius: 50px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.search-bar button:hover {
+    background-color: var(--dark-green);
+}
+
+.search-bar button .fi {
+    color: white; /* Flaticon uses color property */
+    font-size: 1.2rem;
+}
+
+.main-nav .icons a .fi {
+    font-size: 1.5rem; /* Larger icons */
+    color: var(--dark-green);
+    margin-left: 20px;
+    transition: color 0.3s ease, transform 0.3s ease;
+}
+
+.main-nav .icons a .fi:hover {
+    color: var(--primary-green);
+    transform: scale(1.1);
+}
+
+.bottom-nav {
+    background-color: var(--dark-green);
+    display: flex;
+    justify-content: center;
+    padding: 0 2%; /* Reduced padding for more items */
+    position: sticky;
+    top: 0;
+    z-index: 1020;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+}
+
+.bottom-nav a {
+    color: white;
+    text-decoration: none;
+    padding: 15px 18px; /* Adjusted padding */
+    font-weight: 500;
+    transition: background-color 0.3s ease, color 0.3s ease;
+    display: flex;
+    align-items: center;
+}
+
+.bottom-nav a .fi {
+    font-size: 1.1rem;
+    color: white;
+    margin-right: 8px;
+}
+
+.bottom-nav a:hover {
+    background-color: var(--primary-green);
+    color: white; /* Ensure text color remains white on hover */
+}
+
+/* ============================================= */
+/* HERO SLIDER SECTION                           */
+/* ============================================= */
+.hero-section {
+    height: 75vh; /* Slightly taller */
+    width: 100%;
+    position: relative;
+    color: white;
+}
+
+.swiper.hero-slider, .swiper-slide {
+    height: 100%;
+    width: 100%;
+}
+
+.swiper-slide {
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+
+.swiper-slide::after {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.55); /* Slightly darker overlay */
+}
+
+.hero-text {
+    z-index: 10;
+    max-width: 900px;
+    padding: 20px;
+}
+
+.hero-text h1 {
+    font-size: 4rem; /* Larger font */
+    font-weight: 900; /* Bolder font */
+    margin-bottom: 1rem;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+}
+
+.hero-text p {
+    font-size: 1.4rem;
+    margin-bottom: 2rem;
+    text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.4);
+}
+
+.hero-slider .swiper-button-next,
+.hero-slider .swiper-button-prev {
+    color: white;
+    width: 40px;
+    height: 40px;
+    background-color: rgba(42, 157, 143, 0.7);
+    border-radius: 50%;
+    transition: background-color 0.3s ease;
+}
+
+.hero-slider .swiper-button-next:hover,
+.hero-slider .swiper-button-prev:hover {
+    background-color: var(--primary-green);
+}
+
+.hero-slider .swiper-button-next::after,
+.hero-slider .swiper-button-prev::after {
+    font-size: 1.2rem;
+}
+
+
+.hero-slider .swiper-pagination-bullet-active {
+    background-color: var(--primary-green);
+}
+
+/* ============================================= */
+/* MISSION & VISION SECTION                      */
+/* ============================================= */
+.mission-vision-section {
+    padding-top: 5rem;
+    padding-bottom: 5rem;
+}
+.farmer-img {
+    border-radius: 50%;
+    width: 350px; /* Slightly larger */
+    height: 350px;
+    object-fit: cover;
+    border: 8px solid var(--primary-green); /* Thicker border */
+    box-shadow: 0 15px 40px rgba(0, 0, 0, 0.15);
+}
+
+/* ============================================= */
+/* FEATURED PRODUCTS (5 CARDS)                   */
+/* ============================================= */
+.featured-products-section {
+    background-color: var(--light-grey);
+    padding-top: 5rem;
+    padding-bottom: 7rem; /* More space for cards to animate */
+    overflow: hidden;
+}
+
+.cards-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+    height: 500px; /* Increased height */
+    margin-top: 3rem;
+    perspective: 1000px; /* For 3D transformations */
+}
+
+.product-card {
+    position: absolute;
+    width: 250px; /* Larger base size */
+    height: 350px; /* Larger base size */
+    background-color: white;
+    border-radius: 20px;
+    box-shadow: 0 15px 40px rgba(0, 0, 0, 0.15);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 1.8rem 1.2rem;
+    text-align: center;
+    transition: all 0.5s cubic-bezier(0.25, 0.8, 0.25, 1);
+    transform-style: preserve-3d;
+    backface-visibility: hidden;
+    cursor: pointer;
+}
+
+.product-card img {
+    width: 100%;
+    height: 180px; /* Larger image height */
+    object-fit: cover;
+    border-radius: 15px;
+    margin-bottom: 1rem;
+}
+
+.product-card h5 {
+    font-weight: 700;
+    color: var(--dark-green);
+    font-size: 1.3rem;
+    margin-bottom: 0.5rem;
+}
+
+.product-card p {
+    font-size: 0.95rem;
+    color: #666;
+    flex-grow: 1; /* Allows paragraph to take available space */
+}
+
+/* Initial positioning using transforms for GSAP control */
+/* These values will be overridden by GSAP for animation */
+.product-card[data-index="0"] { transform: translateX(-200px) scale(0.85) translateY(20px); z-index: 20; }
+.product-card[data-index="1"] { transform: translateX(-100px) scale(0.9) translateY(10px); z-index: 25; }
+.product-card[data-index="2"] { transform: translateX(0) scale(1) translateY(0px); z-index: 30; } /* Center card */
+.product-card[data-index="3"] { transform: translateX(100px) scale(0.9) translateY(10px); z-index: 25; }
+.product-card[data-index="4"] { transform: translateX(200px) scale(0.85) translateY(20px); z-index: 20; }
+
+/* Styles for the hovered card */
+.product-card.hovered {
+    transform: scale(1.1) translateY(-20px) !important; /* Scale up and lift */
+    z-index: 1000 !important; /* Bring to front */
+    box-shadow: 0 25px 60px rgba(0, 0, 0, 0.3) !important;
+}
+
+/* ============================================= */
+/* GLOBAL PRESENCE (MAP) SECTION                 */
+/* ============================================= */
+.global-presence-section {
+    padding-top: 5rem;
+    padding-bottom: 5rem;
+}
+.map-container {
+    background-color: #e0f2f7; /* Light blue background for map */
+    padding: 20px;
+    height: 100%;
+    min-height: 500px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+    overflow: hidden;
+    border: 1px solid var(--border-color);
+}
+
+#bangladesh-map {
+    width: 100%;
+    height: 100%;
+    max-height: 600px;
+    display: block;
+    border-radius: 10px;
+}
+
+#bangladesh-map .bangladesh-outline {
+    fill: #a2d2ff; /* Light blue for country outline */
+    stroke: #555;
+    stroke-width: 2;
+    transition: fill 0.3s ease;
+}
+
+#dhaka-region {
+    fill: #ffce00; /* Yellow for Dhaka */
+    stroke: #333;
+    stroke-width: 2;
+    cursor: pointer;
+    transition: fill 0.3s ease, transform 0.2s ease;
+}
+
+#dhaka-region:hover {
+    fill: #ffa700; /* Darker yellow on hover */
+    transform: scale(1.05);
+}
+
+#dhaka-region + text {
+    font-weight: 700;
+    font-size: 1.5rem;
+    fill: #264653;
+}
+
+.map-overlay {
+    position: absolute;
+    bottom: 20px;
+    left: 50%;
+    transform: translateX(-50%);
+    background-color: rgba(0, 0, 0, 0.7);
+    color: white;
+    padding: 10px 15px;
+    border-radius: 5px;
+    font-size: 0.9rem;
+    z-index: 5;
+}
+
+
+/* ============================================= */
+/* STATISTICS SECTION                            */
+/* ============================================= */
+.stats-section {
+    background: linear-gradient(rgba(38, 70, 83, 0.85), rgba(38, 70, 83, 0.85)), url('https://images.unsplash.com/photo-1586771107445-d3ca888e2c0b?q=80&w=2070&auto=format&fit=crop') no-repeat center center;
+    background-size: cover;
+    background-attachment: fixed;
+    color: white;
+    padding-top: 6rem;
+    padding-bottom: 6rem;
+}
+
+.stat-item {
+    padding: 1rem;
+}
+.stat-item h3 {
+    font-size: 4rem; /* Larger numbers */
+    font-weight: 900; /* Bolder numbers */
+    color: var(--primary-green); /* Green numbers */
+    margin-bottom: 0.5rem;
+    text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.3);
+}
+.stat-item p {
+    font-size: 1.2rem; /* Larger text */
+    color: #f0f0f0;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+/* ============================================= */
+/* ALL PRODUCTS SECTION                          */
+/* ============================================= */
+.all-products-section {
+    padding-top: 5rem;
+    padding-bottom: 5rem;
+}
+
+.product-grid-card {
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.product-grid-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 15px 30px rgba(0, 0, 0, 0.1);
+}
+
+.product-grid-card .card-img-top {
+    height: 200px;
+    object-fit: cover;
+}
+
+.product-grid-card .card-body {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+.product-grid-card .card-title {
+    font-weight: 700;
+    color: var(--dark-green);
+    font-size: 1.25rem;
+}
+.product-grid-card .card-text {
+    flex-grow: 1; /* Allow description to take space */
+    margin-bottom: 1rem;
+}
+
+/* ============================================= */
+/* FOOTER                                        */
+/* ============================================= */
+.footer-section {
+    background-color: var(--dark-green) !important;
+}
+
+.footer-section h5 {
+    color: var(--primary-green) !important;
+    font-weight: 700;
+}
+
+.footer-section a {
+    color: white;
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
+.footer-section a:hover {
+    color: var(--primary-green) !important;
+    text-decoration: underline;
+}
+
+.footer-section p {
+    font-size: 0.95rem;
+}
+
+.footer-section p i.fi {
+    font-size: 1rem;
+    vertical-align: middle;
+}
+
+
+/* ============================================= */
+/* GSAP FADE-IN ANIMATION                        */
+/* ============================================= */
+/* Initial states for GSAP animations */
+[data-animate="fade-in-up"] { opacity: 0; transform: translateY(30px); }
+[data-animate="fade-in-left"] { opacity: 0; transform: translateX(-30px); }
+[data-animate="fade-in-right"] { opacity: 0; transform: translateX(30px); }
+[data-animate="scale-in"] { opacity: 0; transform: scale(0.8); }
+
+/* Hero text animation (handled by JS, but this is the initial state) */
+.hero-text {
+    opacity: 0;
+    transform: translateY(20px);
+}
+
+
+/* ============================================= */
+/* RESPONSIVENESS                                */
+/* ============================================= */
+@media (max-width: 1200px) {
+    .main-nav .search-bar { max-width: 400px; }
+    .bottom-nav a { padding: 15px 12px; font-size: 0.95rem; }
+    .bottom-nav a .fi { font-size: 1rem; margin-right: 5px;}
+
+    .cards-container {
+        height: 400px; /* Adjust height for smaller screens */
+    }
+    .product-card {
+        width: 200px;
+        height: 300px;
+        padding: 1rem;
+    }
+    .product-card img { height: 120px; }
+    .product-card h5 { font-size: 1.1rem; }
+    .product-card p { font-size: 0.85rem; }
+
+    /* Adjust initial card positions for smaller widths */
+    .product-card[data-index="0"] { transform: translateX(-350px) scale(0.7); }
+    .product-card[data-index="1"] { transform: translateX(-180px) scale(0.8) translateY(15px); }
+    .product-card[data-index="2"] { transform: translateX(0) scale(0.95) translateY(0); }
+    .product-card[data-index="3"] { transform: translateX(180px) scale(0.8) translateY(15px); }
+    .product-card[data-index="4"] { transform: translateX(350px) scale(0.7); }
+
+}
+
+@media (max-width: 992px) {
+    .hero-text h1 { font-size: 3rem; }
+    .hero-text p { font-size: 1.1rem; }
+
+    .main-nav { flex-wrap: wrap; height: auto; padding: 1rem 5%; }
+    .main-nav .logo { order: 1; width: 100%; text-align: center; margin-bottom: 1rem; }
+    .main-nav .icons { order: 2; width: 100%; text-align: center; margin-bottom: 1rem;}
+    .main-nav .search-bar { order: 3; width: 100%; max-width: 100%; margin: 0; }
+    
+    .bottom-nav { justify-content: flex-start; overflow-x: auto; padding-left: 1rem; padding-right: 1rem; }
+    .bottom-nav a { white-space: nowrap; padding: 15px 10px; font-size: 0.9rem;}
+    .bottom-nav a .fi { margin-right: 4px; }
+
+    .farmer-img { width: 250px; height: 250px; border-width: 5px; }
+    .mission-vision-section .row,
+    .global-presence-section .row {
+        flex-direction: column-reverse; /* Map/text order for better flow on small screens */
+    }
+
+    .cards-container {
+        display: grid;
+        grid-template-columns: 1fr;
+        gap: 1.5rem;
+        height: auto;
+        padding-bottom: 2rem;
+    }
+    .product-card {
+        position: static;
+        transform: none !important; /* Reset transforms for grid layout */
+        width: 90%;
+        max-width: 300px;
+        height: auto;
+        z-index: 1 !important;
+        margin: auto; /* Center cards */
+        box-shadow: 0 5px 20px rgba(0, 0, 0, 0.1);
+        padding: 1.5rem;
+    }
+    .product-card img { height: 150px; }
+    .product-card.hovered {
+        transform: scale(1.03) !important;
+        box-shadow: 0 10px 30px rgba(0,0,0,0.2) !important;
+    }
+}
+
+@media (max-width: 768px) {
+    .hero-section { height: 50vh; }
+    .hero-text h1 { font-size: 2.2rem; }
+    .hero-text p { font-size: 1rem; }
+
+    .top-nav { display: none; } /* Hide top nav on small screens */
+    .main-nav { height: auto; padding: 10px 1rem; }
+    .main-nav .logo { margin-bottom: 0.5rem; }
+    .main-nav .icons { margin-bottom: 0.5rem; }
+    .main-nav .icons a .fi { margin-left: 10px; }
+
+    .stat-item h3 { font-size: 3rem; }
+    .stat-item p { font-size: 1rem; }
+
+    .footer-section .col-md-3, .col-md-2, .col-md-4 {
+        margin-top: 1.5rem !important;
+        text-align: center !important;
+    }
+    .footer-section .col-md-7, .col-md-5 {
+        text-align: center !important;
+    }
+}
+
+@media (max-width: 576px) {
+    .hero-text h1 { font-size: 1.8rem; }
+    .hero-text p { font-size: 0.9rem; }
+    .btn-lg { padding: 0.8rem 1.5rem; font-size: 0.9rem; }
+    .section-title { font-size: 1.8rem; }
+    .farmer-img { width: 200px; height: 200px; }
+}
